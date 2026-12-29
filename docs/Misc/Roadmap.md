@@ -1,5 +1,16 @@
 # Roadmap
 
+## 1.7.6
+Released 12/29/2026
+
+### Objectives
+- Bug Fixes
+    - Fix security vulnerabilities(Issue: #1542)
+    - Return 403 on Access Denied(Issue: #1536)
+- Misc
+    - Update dependencies
+    - Removed mentions of Demo site(Discussion: #1537)
+
 ## 1.7.5
 Released 11/19/2026
 

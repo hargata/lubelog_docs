@@ -1,5 +1,14 @@
 # Roadmap
 
+## 1.7.7
+Released 12/30/2026
+
+### Objectives
+- Bug Fixes
+    - Fix CSV import bug(Issue: #1546)
+    - Fix gas supplies not restored upon API delete(Issue: #1545)
+    - Fix too many decimal places from API(Issue: #1521 PR: #1540 by [neoisg8](https://github.com/neoisg8))
+
 ## 1.7.6
 Released 12/29/2026
 
